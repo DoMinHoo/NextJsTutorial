@@ -1,6 +1,6 @@
-"use client"; // Error boundaries must be Client Components
+"use client";
 
-import "./globals.css";
+import "./(customer)/globals.css";
 
 export default function GlobalError() {
     return (
